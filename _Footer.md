@@ -1,1 +1,1 @@
-<div align="center">Visite meu [GitHub](https://github.com/1Rhuan)</div>
+<div align="center">Visite meu <a href="https://github.com/1Rhuan">GitHub</a></div>
