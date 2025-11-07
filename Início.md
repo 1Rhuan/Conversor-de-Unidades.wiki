@@ -2,11 +2,11 @@
   
 **Prazo final 25/11/2025**
 
-# Componentes principais
+# Componentes Principais
 - [Projeto de Desenvolvimento de Software](docs/requirements/Projeto-de-Desenvolvimento-de-Software.md)
 - [Relatório de Processo e Qualidade](docs/requirements/Relatório-de-Processo-e-Qualidade.md)
 
-# Nosso tema
+# Nosso Tema
 
 **Conversor de Unidades (Múltiplo)**
 
